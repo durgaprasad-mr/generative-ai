@@ -42,7 +42,10 @@ search engine and RAG application, and the evaluations needed to hill climb
 
 Grounded generation is crucial for enhancing the accuracy, factuality, and relevance of large language models (LLMs). By connecting LLMs to real-time data sources, including private enterprise data, grounding minimizes hallucinations and enables access to the latest information.
 
-The [Vertex AI Search Grounded Generation Playground](../search/grounded-generation-playground/README.md) showcases this by offering a Next.js-based interface for experimenting with the Vertex AI Search Grounded Generation API. It differentiates itself through features like a chat interface with multi-turn grounding, side-by-side comparison of grounded and ungrounded responses, dynamic retrieval with an adjustable threshold for cost optimization, and support for various grounding sources, including Google Search, Vertex AI Search, and custom integrations. Explore the playground to experience the power of grounded generation and learn how to integrate it into your own applications. For detailed instructions and setup, refer to the [grounded-generation-playground setup instructions](../search/grounded-generation-playground/README.md).
+The [Gemini grounding notebook](../gemini/grounding/intro-grounding-gemini.ipynb)
+demonstrates how to ground Gemini responses with Google Search and Vertex AI
+Search. The [Vertex AI Search web app](../search/web-app/) demonstrates how to
+search a document collection.
 
 ## Measuring RAG/Grounding Quality
 
@@ -160,6 +163,11 @@ More coming soon.
 
 ## Build with a Vector Database
 
+For an AlloyDB example, use the
+[AlloyDB RAG notebook](../gemini/use-cases/retrieval-augmented-generation/rag_embeddings_and_index_with_alloydb.ipynb).
+It demonstrates generating embeddings, indexing documents, and retrieving
+relevant context with AlloyDB for PostgreSQL.
+
 Vertex AI Vector Search (Formerly known as Matching Engine) is a highly scalable
 and performant vector database which powers Vertex AI Search.
 
@@ -216,9 +224,6 @@ The best explanation of embeddings I've seen
 - **[tutorial_vertex_ai_search_rag_agent.ipynb](../gemini/agent-engine/tutorial_vertex_ai_search_rag_agent.ipynb)**:
   Demonstrates building and deploying a conversational search agent on Vertex AI using LangChain, a reasoning engine, and RAG with Vertex AI Search to
   query a movie dataset.
-- **[tutorial_alloydb_rag_agent.ipynb](../gemini/agent-engine/tutorial_alloydb_rag_agent.ipynb)**:
-  Demonstrates deploying a RAG application using LangChain, AlloyDB for
-  PostgreSQL, and Vertex AI, covering setup, deployment, and cleanup.
 - **[tutorial_cloud_sql_pg_rag_agent.ipynb](../gemini/agent-engine/tutorial_cloud_sql_pg_rag_agent.ipynb)**:
   Demonstrates deploying a RAG application using LangChain, Vertex AI, and
   Cloud SQL for PostgreSQL, enabling semantic search and LLM-based responses.
@@ -236,7 +241,6 @@ solutions.
   - **[RAG_Based_on_Sensitive_Data_Protection_using_Faker.ipynb](../gemini/use-cases/retrieval-augmented-generation/RAG_Based_on_Sensitive_Data_Protection_using_Faker.ipynb)**
   - **[code_rag.ipynb](../gemini/use-cases/retrieval-augmented-generation/code_rag.ipynb)**
   - **[intra_knowledge_qna.ipynb](../gemini/use-cases/retrieval-augmented-generation/intra_knowledge_qna.ipynb)**
-  - **[intro_multimodal_rag.ipynb](../gemini/use-cases/retrieval-augmented-generation/intro_multimodal_rag.ipynb)**
   - **[llamaindex_rag.ipynb](../gemini/use-cases/retrieval-augmented-generation/llamaindex_rag.ipynb)**
   - **[multimodal_rag_langchain.ipynb](../gemini/use-cases/retrieval-augmented-generation/multimodal_rag_langchain.ipynb)**
   - **[small_to_big_rag.ipynb](../gemini/use-cases/retrieval-augmented-generation/small_to_big_rag/small_to_big_rag.ipynb)**
